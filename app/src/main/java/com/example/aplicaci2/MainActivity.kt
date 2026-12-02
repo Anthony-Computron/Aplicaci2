@@ -208,7 +208,7 @@ fun CameraGalleryApp() {
                 Column(horizontalAlignment = Alignment.CenterHorizontally) {
                     Image(
                         bitmap = photo.asImageBitmap(),
-                        contentDescription = "Foto Ampliada",
+                        contentDescription = "Foto Ampliadas",
                         modifier = Modifier
                             .fillMaxWidth()
                             .clip(RoundedCornerShape(12.dp)),
