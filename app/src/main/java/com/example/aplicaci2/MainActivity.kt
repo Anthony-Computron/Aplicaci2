@@ -142,7 +142,7 @@ fun CameraGalleryApp() {
             Spacer(modifier = Modifier.height(16.dp))
 
             Text(
-                text = "Fotos tomadas (${photoList.size})",
+                text = "Fotos Tomadas (${photoList.size})",
                 style = MaterialTheme.typography.titleSmall,
                 modifier = Modifier.fillMaxWidth(),
                 textAlign = TextAlign.Start
